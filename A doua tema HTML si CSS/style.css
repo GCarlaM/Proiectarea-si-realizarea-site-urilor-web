@@ -1,0 +1,255 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.5;
+  background: linear-gradient(180deg, #ffe4f2, #fff);
+  color: #444;
+}
+
+body {
+  padding: 24px;
+}
+
+/* Container */
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  background: #fff0f8;
+  border-radius: 16px;
+  box-shadow: 0 6px 24px rgba(255, 105, 180, 0.2);
+  overflow: hidden;
+}
+
+/* Header */
+header {
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: #ffd6eb;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  overflow: hidden; /* decupează imaginea în cerc */
+  background: linear-gradient(135deg, #ffb6d9, #ffa6c9);
+  box-shadow: 0 4px 12px rgba(255, 182, 193, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* face poza să se potrivească perfect */
+}
+
+.title h1 {
+  font-size: 22px;
+  color: #d63384;
+}
+
+.title p {
+  font-size: 14px;
+  color: #884466;
+}
+
+/* Navigation */
+nav a {
+  margin-left: 12px;
+  text-decoration: none;
+  color: #d63384;
+  font-weight: 600;
+  font-size: 15px;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ff66b2;
+}
+
+/* Main content */
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 28px 32px;
+}
+
+.about h2,
+.projects h2,
+.contact h2 {
+  color: #d63384;
+}
+
+.about {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.about p {
+  color: #555;
+}
+
+.aside {
+  padding: 16px;
+  background: #ffe6f3;
+  border-radius: 12px;
+  color: #833;
+}
+
+/* Projects section */
+.projects header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cards {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1 1 calc(33.333% - 12px);
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 220px;
+  box-shadow: 0 2px 10px rgba(255, 182, 193, 0.3);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card figure {
+  height: 110px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ffc1dc, #ff99c8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #fff;
+}
+
+.card h3 {
+  font-size: 16px;
+  color: #cc3366;
+}
+
+.card p {
+  font-size: 13px;
+  color: #555;
+}
+
+.card .actions {
+  margin-top: auto;
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #ff66b2;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 13px;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #ff85c1;
+}
+
+/* Contact section */
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 18px;
+  align-items: start;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input,
+textarea {
+  padding: 10px;
+  border: 1px solid #ffc1dc;
+  border-radius: 10px;
+  font-size: 14px;
+  background: #fffafa;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* Footer */
+footer {
+  padding: 18px 32px;
+  background: #ffd6eb;
+  color: #884466;
+  font-size: 13px;
+  text-align: center;
+  border-top: 2px dashed #ffb6d9;
+}
+
+/* Responsive design */
+@media (max-width: 900px) {
+  .card {
+    flex: 1 1 calc(50% - 12px);
+  }
+
+  .contact {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .card {
+    flex: 1 1 100%;
+  }
+
+  .avatar {
+    width: 56px;
+    height: 56px;
+  }
+}
